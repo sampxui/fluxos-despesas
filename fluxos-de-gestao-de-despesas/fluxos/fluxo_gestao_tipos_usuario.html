@@ -1,0 +1,143 @@
+
+<div style="font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif); max-width: 720px; margin: 0 auto; padding: 24px 16px; color: var(--text-primary, #1a1a1a);">
+<h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Fluxograma do processo de gestão de tipos de usuário, desde a lista de tipos existentes até a criação de um novo tipo com permissões e sua aplicação a usuários.</h2>
+
+<style>
+  .node { box-sizing:border-box; border: 1px solid var(--border-default, #d9d9d9); border-radius: 10px; padding: 12px 16px; background: var(--surface-primary, #fff); text-align: center; }
+  .node-title { font-weight: 600; font-size: 14px; }
+  .node-sub { font-size: 12px; color: var(--text-secondary, #666); margin-top: 2px; }
+  .arrow { display:flex; justify-content:center; }
+  .arrow svg { display:block; }
+  .row { display:flex; gap:12px; justify-content:center; }
+  .row > .node { flex:1; }
+  .section-header { background: var(--surface-secondary, #f5f5f5); border: 1px solid var(--border-default,#d9d9d9); border-radius: 10px; padding: 10px 16px; font-weight:700; font-size:13px; text-align:center; letter-spacing:0.3px; text-transform:uppercase; }
+  .list-box { box-sizing:border-box; border:1px solid var(--border-default,#d9d9d9); border-radius:10px; padding:12px 16px; background: var(--surface-primary,#fff); font-size:13px; }
+  .list-box ul { margin:6px 0 0 0; padding-left:18px; }
+  .list-box li { margin:2px 0; }
+  .decision { border:1px solid var(--border-default,#d9d9d9); border-radius:10px; padding:12px 16px; background: var(--surface-primary,#fff); text-align:center; font-weight:600; font-size:13px; }
+  .tag { display:inline-block; font-size:11px; color: var(--text-secondary,#666); margin-top:4px; }
+  .col { display:flex; flex-direction:column; align-items:stretch; gap:8px; flex:1; min-width:0; }
+  .col > .node { flex:none; }
+</style>
+
+<div style="display:flex; flex-direction:column; gap:10px;">
+
+  <div class="node" style="background:var(--surface-secondary,#f5f5f5); font-weight:700;">
+    GESTÃO DE TIPOS DE USUÁRIO
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node"><div class="node-title">Lista de tipos de usuário</div></div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="row">
+    <div class="node"><div class="node-title">Motorista</div><div class="node-sub">Default</div></div>
+    <div class="node"><div class="node-title">Gestor de Base</div></div>
+    <div class="node"><div class="node-title">Financeiro</div><div class="node-sub">Default</div></div>
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node" style="border-style:dashed;"><div class="node-title">+ Criar novo tipo</div><div class="node-sub">Somente Administrador</div></div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="section-header">Etapa 2 — Criar novo tipo</div>
+  <div class="list-box">
+    <ul>
+      <li>Nome do tipo</li>
+      <li>Descrição</li>
+      <li>Copiar permissões de outro tipo? (opcional)</li>
+    </ul>
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node" style="background:var(--surface-secondary,#f5f5f5); font-weight:700;">
+    Etapa 3 — Configuração de permissões
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="row">
+    <div class="col">
+      <div class="node" style="width:100%; font-weight:600;">Verba</div>
+      <div class="list-box" style="width:100%;"><ul>
+        <li>Distribuir verba</li>
+        <li>Visualizar verba</li>
+        <li>Recolher verba</li>
+        <li>Solicitação de verba</li>
+        <li>Aprovar solicitação de verba</li>
+        <li>Ver relatórios</li>
+        <li>Visualização das movimentações</li>
+      </ul></div>
+    </div>
+    <div class="col">
+      <div class="node" style="width:100%; font-weight:600;">Usuários</div>
+      <div class="list-box" style="width:100%;"><ul>
+        <li>Criar usuários</li>
+        <li>Editar usuários</li>
+        <li>Remover usuários</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="decision">Todas as permissões configuradas?</div>
+
+  <div class="row" style="align-items:flex-start;">
+    <div class="col">
+      <div class="tag">Não</div>
+      <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+      <div class="node">Voltar para edição</div>
+    </div>
+    <div class="col">
+      <div class="tag">Sim</div>
+      <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+      <div class="node">Revisar tipo</div>
+    </div>
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="section-header">Etapa 4 — Revisão</div>
+  <div class="list-box"><ul>
+    <li>Nome</li>
+    <li>Descrição</li>
+    <li>Lista de permissões habilitadas</li>
+    <li>Impacto operacional</li>
+  </ul></div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node" style="border-style:dashed; font-weight:600;">Criar Tipo de Usuário</div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node">Tipo criado com sucesso</div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node" style="background:var(--surface-secondary,#f5f5f5); font-weight:700;">Disponível para utilização</div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="row">
+    <div class="node">Criar usuário</div>
+    <div class="node">Editar usuário</div>
+    <div class="node">Criação em lote</div>
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node">Selecionar Tipo de Usuário</div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node" style="background:var(--surface-secondary,#f5f5f5);">Usuário recebe automaticamente todas as permissões definidas naquele tipo</div>
+
+</div>
+</div>

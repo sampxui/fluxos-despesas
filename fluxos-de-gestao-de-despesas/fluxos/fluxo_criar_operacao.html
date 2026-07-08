@@ -1,0 +1,109 @@
+<div style="font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif); max-width: 720px; margin: 0 auto; padding: 24px 16px; color: var(--text-primary, #1a1a1a);">
+<h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Fluxograma do processo de criação de conta despesa ou operação, desde os dados da operação até permissões, responsáveis, revisão e confirmação.</h2>
+
+<style>
+  .node { box-sizing:border-box; border: 1px solid var(--border-default, #d9d9d9); border-radius: 10px; padding: 12px 16px; background: var(--surface-primary, #fff); text-align: center; }
+  .node-title { font-weight: 600; font-size: 14px; }
+  .node-sub { font-size: 12px; color: var(--text-secondary, #666); margin-top: 2px; }
+  .arrow { display:flex; justify-content:center; }
+  .arrow svg { display:block; }
+  .row { display:flex; gap:12px; justify-content:center; align-items:stretch; }
+  .row > .node, .row > .col { flex:1; }
+  .section-header { box-sizing:border-box; background: var(--surface-secondary, #f5f5f5); border: 1px solid var(--border-default,#d9d9d9); border-radius: 10px; padding: 10px 16px; font-weight:700; font-size:13px; text-align:center; letter-spacing:0.3px; text-transform:uppercase; }
+  .list-box { box-sizing:border-box; border:1px solid var(--border-default,#d9d9d9); border-radius:10px; padding:12px 16px; background: var(--surface-primary,#fff); font-size:13px; }
+  .list-box ul { margin:6px 0 0 0; padding-left:18px; }
+  .list-box li { margin:2px 0; }
+  .list-box .ex { color: var(--text-secondary,#666); font-style:italic; }
+  .decision { border:1px solid var(--border-default,#d9d9d9); border-radius:10px; padding:12px 16px; background: var(--surface-primary,#fff); text-align:center; font-weight:600; font-size:13px; }
+  .tag { display:inline-block; font-size:11px; color: var(--text-secondary,#666); margin-top:4px; }
+  .col { display:flex; flex-direction:column; align-items:stretch; gap:8px; min-width:0; }
+  .col > .node { flex:none; }
+  .note-box { border:1px dashed var(--border-default,#d9d9d9); border-radius:10px; padding:12px 16px; background: var(--surface-secondary,#f5f5f5); font-size:13px; }
+  @media (max-width: 640px) {
+    .row { flex-direction:column; }
+  }
+</style>
+
+<div style="display:flex; flex-direction:column; gap:10px;">
+
+  <div class="node" style="background:var(--surface-secondary,#f5f5f5); font-weight:700;">
+    CRIAR CONTA DESPESA
+  </div>
+
+  <div class="list-box" style="text-align:center;">
+    <b>Objetivo:</b> criar uma nova operação ou conta despesa, definindo dados principais, políticas, regras e usuários responsáveis.
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node"><div class="node-title">Início</div><div class="node-sub">Tela de operações / contas</div></div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node"><div class="node-title">Botão de Criar Conta</div></div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="section-header">Etapa 1 - Dados da operação</div>
+  <div class="list-box">
+    <ul>
+      <li>Nome da operação</li>
+      <li>Tipo</li>
+      <li>Descrição</li>
+      <li>Região (uma ou mais)</li>
+    </ul>
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="section-header">Etapa 2 - Políticas e usuários responsáveis</div>
+  <div class="row">
+    <div class="col">
+      <div class="node" style="width:100%; font-weight:600;">Políticas e regras</div>
+      <div class="list-box"><ul>
+        <li>Selecionar políticas globais já configuradas</li>
+      </ul>
+      <div class="node" style="border-style:dashed; margin-top:10px; font-size:13px;">
+        Atalho: Gestão de Políticas e Regras de Uso
+      </div></div>
+    </div>
+    <div class="col">
+      <div class="node" style="width:100%; font-weight:600;">Responsáveis</div>
+      <div class="list-box"><ul>
+        <li>Adicionar usuários personalizados para a operação</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="section-header">Etapa 3 - Revisão</div>
+  <div class="list-box">
+    <ul>
+      <li>Dados da operação</li>
+      <li>Políticas globais selecionadas</li>
+      <li>Usuários responsáveis</li>
+    </ul>
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node" style="border-style:dashed; font-weight:600;">Confirmar criação</div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node" style="background:var(--surface-secondary,#f5f5f5); font-weight:700;">Conta despesa criada</div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="section-header">Pontos importantes da UX</div>
+  <div class="note-box"><ul>
+    <li>Visão consolidada para revisão dos dados da operação, responsáveis, políticas e status.</li>
+    <li>Redução da quantidade de cliques e etapas para tornar o processo mais eficiente.</li>
+    <li>Visibilidade clara das políticas globais, permissões e regras aplicadas antes da confirmação.</li>
+    <li>Seleção simples de gestores e usuários responsáveis por tipo de usuário.</li>
+    <li>Estrutura preparada para futuras ações de gerenciamento da operação e dos responsáveis vinculados.</li>
+  </ul></div>
+
+</div>
+</div>

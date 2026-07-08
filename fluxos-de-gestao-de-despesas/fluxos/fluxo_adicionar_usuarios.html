@@ -1,0 +1,140 @@
+<div style="font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif); max-width: 720px; margin: 0 auto; padding: 24px 16px; color: var(--text-primary, #1a1a1a);">
+<h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Fluxograma do processo de adicionar usuários, contemplando criação individual, criação em lote, revisão dos dados, confirmação e pontos importantes de experiência.</h2>
+
+<style>
+  .node { box-sizing:border-box; border: 1px solid var(--border-default, #d9d9d9); border-radius: 10px; padding: 12px 16px; background: var(--surface-primary, #fff); text-align: center; }
+  .node-title { font-weight: 600; font-size: 14px; }
+  .node-sub { font-size: 12px; color: var(--text-secondary, #666); margin-top: 2px; }
+  .arrow { display:flex; justify-content:center; }
+  .arrow svg { display:block; }
+  .row { display:flex; gap:12px; justify-content:center; align-items:stretch; }
+  .row > .node, .row > .col { flex:1; }
+  .section-header { box-sizing:border-box; background: var(--surface-secondary, #f5f5f5); border: 1px solid var(--border-default,#d9d9d9); border-radius: 10px; padding: 10px 16px; font-weight:700; font-size:13px; text-align:center; letter-spacing:0.3px; text-transform:uppercase; }
+  .list-box { box-sizing:border-box; border:1px solid var(--border-default,#d9d9d9); border-radius:10px; padding:12px 16px; background: var(--surface-primary,#fff); font-size:13px; }
+  .list-box ul { margin:6px 0 0 0; padding-left:18px; }
+  .list-box li { margin:2px 0; }
+  .list-box .ex { color: var(--text-secondary,#666); font-style:italic; }
+  .decision { border:1px solid var(--border-default,#d9d9d9); border-radius:10px; padding:12px 16px; background: var(--surface-primary,#fff); text-align:center; font-weight:600; font-size:13px; }
+  .tag { display:inline-block; font-size:11px; color: var(--text-secondary,#666); margin-top:4px; }
+  .col { display:flex; flex-direction:column; align-items:stretch; gap:8px; min-width:0; }
+  .col > .node { flex:none; }
+  .note-box { border:1px dashed var(--border-default,#d9d9d9); border-radius:10px; padding:12px 16px; background: var(--surface-secondary,#f5f5f5); font-size:13px; }
+  .actions { display:flex; gap:8px; margin-top:10px; }
+  .actions .node { flex:1; padding:10px 12px; font-size:13px; }
+  @media (max-width: 640px) {
+    .row { flex-direction:column; }
+    .actions { flex-direction:column; }
+  }
+</style>
+
+<div style="display:flex; flex-direction:column; gap:10px;">
+
+  <div class="node" style="background:var(--surface-secondary,#f5f5f5); font-weight:700;">
+    ADICIONAR USUÁRIOS
+  </div>
+
+  <div class="list-box" style="text-align:center;">
+    <b>Objetivo:</b> cadastrar novos usuários individualmente ou em lote, revisar dados, enviar convite e registrar a confirmação do processo.
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node"><div class="node-title">Início</div><div class="node-sub">Tela de usuários</div></div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node"><div class="node-title">Botão de adicionar usuários</div></div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="decision">Como deseja adicionar usuários?</div>
+
+  <div class="row" style="align-items:flex-start;">
+    <div class="col">
+      <div class="tag">Opção 1</div>
+      <div class="node" style="width:100%; font-weight:600;">Adicionar individualmente</div>
+
+      <div class="section-header">Etapa 1 - Dados do usuário</div>
+      <div class="list-box"><ul>
+        <li>Nome</li>
+        <li>CPF</li>
+        <li>Email</li>
+        <li>Telefone</li>
+        <li>Tipo de usuário</li>
+        <li>Operação vinculada</li>
+        <li>Cartão do usuário</li>
+      </ul>
+      <div class="actions">
+        <div class="node">Salvar</div>
+        <div class="node">Salvar e adicionar outro</div>
+      </div></div>
+
+      <div class="section-header">Etapa 2 - Revisão dos dados</div>
+      <div class="list-box"><ul>
+        <li>Quantidade de novos usuários</li>
+        <li>Quantidade por operação</li>
+        <li>Preview do convite que será enviado</li>
+        <li>Informação sobre convite e ativação</li>
+      </ul></div>
+
+      <div class="section-header">Etapa 3 - Confirmação</div>
+      <div class="list-box"><ul>
+        <li>Quantidade de novos usuários</li>
+        <li>Quantidade por operação</li>
+        <li>Data do envio</li>
+        <li>Responsável pelo envio</li>
+      </ul></div>
+    </div>
+
+    <div class="col">
+      <div class="tag">Opção 2</div>
+      <div class="node" style="width:100%; font-weight:600;">Adicionar em lote</div>
+
+      <div class="section-header">Etapa 1 - Upload da planilha</div>
+      <div class="list-box"><ul>
+        <li>Baixar modelo de planilha</li>
+        <li>Enviar planilha preenchida</li>
+        <li>Validar estrutura dos dados</li>
+      </ul></div>
+
+      <div class="section-header">Etapa 2 - Revisão dos dados</div>
+      <div class="list-box"><ul>
+        <li>Quantidade de novos usuários</li>
+        <li>Quantidade por operação</li>
+        <li>Processamentos com erro</li>
+        <li>Preview do convite que será enviado</li>
+        <li>Informação sobre convite e ativação</li>
+      </ul></div>
+
+      <div class="section-header">Etapa 3 - Confirmação</div>
+      <div class="list-box"><ul>
+        <li>Quantidade de novos usuários</li>
+        <li>Quantidade por operação</li>
+        <li>Data do envio</li>
+        <li>Responsável pelo envio</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="node" style="background:var(--surface-secondary,#f5f5f5); font-weight:700;">Usuários adicionados</div>
+
+  <div class="arrow"><svg width="16" height="20"><line x1="8" y1="0" x2="8" y2="14" stroke="var(--border-default,#999)" stroke-width="1.5"/><polygon points="8,20 3,12 13,12" fill="var(--border-default,#999)"/></svg></div>
+
+  <div class="section-header">Pontos importantes da UX</div>
+  <div class="note-box"><ul>
+    <li>Visão consolidada para revisão dos usuários adicionados, incluindo diferentes operações e status.</li>
+    <li>Possibilidade de adicionar múltiplos usuários de forma individual sem reiniciar o fluxo.</li>
+    <li>Redução da quantidade de cliques e etapas para tornar o processo mais eficiente.</li>
+    <li>Visibilidade do status de onboarding e ativação do cartão de cada usuário.</li>
+    <li>Preview do convite antes do envio, permitindo validação das informações.</li>
+    <li>Preview do cartão que será disponibilizado ao usuário.</li>
+    <li>Estrutura preparada para futuras ações de gerenciamento, como edição do tipo de usuário, exclusão, desativação e bloqueio do cartão.</li>
+    <li>Visão unificada do usuário vinculado a múltiplas operações dentro do aplicativo.</li>
+    <li>Fluxo de solicitação e ativação do cartão pelo usuário adicionado dentro do app.</li>
+    <li>Mapeamento dos possíveis estados de erro, com mensagens, causas e ações de recuperação.</li>
+  </ul></div>
+
+</div>
+</div>

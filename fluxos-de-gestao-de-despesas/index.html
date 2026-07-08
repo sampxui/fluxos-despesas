@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fluxos de Gestão de Despesas</title>
+  <style>
+    :root {
+      --text-primary: #1a1a1a;
+      --text-secondary: #666;
+      --surface-primary: #fff;
+      --surface-secondary: #f5f5f5;
+      --border-default: #d9d9d9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-primary);
+      background: var(--surface-primary);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+    .header {
+      border: 1px solid var(--border-default);
+      border-radius: 10px;
+      padding: 18px 20px;
+      background: var(--surface-secondary);
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 18px;
+      letter-spacing: 0.2px;
+      text-transform: uppercase;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      color: var(--text-secondary);
+      font-size: 13px;
+    }
+    .grid {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    a {
+      display: block;
+      border: 1px solid var(--border-default);
+      border-radius: 10px;
+      padding: 14px 16px;
+      color: inherit;
+      text-decoration: none;
+      background: var(--surface-primary);
+    }
+    a:hover {
+      background: var(--surface-secondary);
+    }
+    .title {
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .desc {
+      margin-top: 3px;
+      color: var(--text-secondary);
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="header">
+      <h1>Fluxos de Gestão de Despesas</h1>
+      <p class="subtitle">Biblioteca de fluxos operacionais em HTML</p>
+    </section>
+
+    <section class="grid" aria-label="Lista de fluxos">
+      <a href="fluxos/fluxo_adicionar_saldo.html">
+        <div class="title">Adicionar Saldo</div>
+        <div class="desc">Envio de verba para operação ou usuário.</div>
+      </a>
+      <a href="fluxos/fluxo_retornar_saldo.html">
+        <div class="title">Retornar Saldo</div>
+        <div class="desc">Retorno de saldo a partir de operação ou usuário.</div>
+      </a>
+      <a href="fluxos/fluxo_criar_operacao.html">
+        <div class="title">Criar Conta Despesa</div>
+        <div class="desc">Criação de operação com políticas e responsáveis.</div>
+      </a>
+      <a href="fluxos/fluxo_adicionar_usuarios.html">
+        <div class="title">Adicionar Usuários</div>
+        <div class="desc">Cadastro individual ou em lote.</div>
+      </a>
+      <a href="fluxos/fluxo_gestao_tipos_usuario.html">
+        <div class="title">Gestão de Tipos de Usuário</div>
+        <div class="desc">Criação e configuração de permissões por tipo.</div>
+      </a>
+      <a href="fluxos/fluxo_politicas_regras_de_uso.html">
+        <div class="title">Políticas e Regras de Uso</div>
+        <div class="desc">Configuração de políticas globais e regras operacionais.</div>
+      </a>
+    </section>
+  </main>
+</body>
+</html>
